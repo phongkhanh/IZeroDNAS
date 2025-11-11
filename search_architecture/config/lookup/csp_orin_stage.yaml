@@ -1,0 +1,384 @@
+stage:1-gamma:0.25-depth:2:
+  latency: 0.016369
+  mean: 0.016369
+  variance: 0.0
+stage:1-gamma:0.25-depth:4:
+  latency: 0.017492
+  mean: 0.017492
+  variance: 0.0
+stage:1-gamma:0.25-depth:6:
+  latency: 0.020026
+  mean: 0.020026
+  variance: 0.0
+stage:1-gamma:0.25-depth:8:
+  latency: 0.024307
+  mean: 0.024307
+  variance: 0.0
+stage:1-gamma:0.5-depth:2:
+  latency: 0.018383
+  mean: 0.018383
+  variance: 0.0
+stage:1-gamma:0.5-depth:4:
+  latency: 0.024029
+  mean: 0.024029
+  variance: 0.0
+stage:1-gamma:0.5-depth:6:
+  latency: 0.028594
+  mean: 0.028594
+  variance: 0.0
+stage:1-gamma:0.5-depth:8:
+  latency: 0.033052
+  mean: 0.033052
+  variance: 0.0
+stage:1-gamma:0.75-depth:2:
+  latency: 0.02131
+  mean: 0.02131
+  variance: 0.0
+stage:1-gamma:0.75-depth:4:
+  latency: 0.032102
+  mean: 0.032102
+  variance: 0.0
+stage:1-gamma:0.75-depth:6:
+  latency: 0.039472
+  mean: 0.039472
+  variance: 0.0
+stage:1-gamma:0.75-depth:8:
+  latency: 0.046163
+  mean: 0.046163
+  variance: 0.0
+stage:2-gamma:0.5-depth:2:
+  latency: 0.014645
+  mean: 0.014645
+  variance: 0.0
+stage:2-gamma:0.5-depth:8:
+  latency: 0.020991
+  mean: 0.020991
+  variance: 0.0
+stage:2-gamma:0.5-depth:6:
+  latency: 0.018495
+  mean: 0.018495
+  variance: 0.0
+stage:2-gamma:0.5-depth:4:
+  latency: 0.016316
+  mean: 0.016316
+  variance: 0.0
+stage:2-gamma:0.75-depth:8:
+  latency: 0.030791
+  mean: 0.030791
+  variance: 0.0
+stage:2-gamma:0.75-depth:4:
+  latency: 0.020418
+  mean: 0.020418
+  variance: 0.0
+stage:2-gamma:0.75-depth:2:
+  latency: 0.01464
+  mean: 0.01464
+  variance: 0.0
+stage:2-gamma:0.75-depth:6:
+  latency: 0.024967
+  mean: 0.024967
+  variance: 0.0
+stage:2-gamma:0.25-depth:2:
+  latency: 0.010806
+  mean: 0.010806
+  variance: 0.0
+stage:2-gamma:0.25-depth:4:
+  latency: 0.013369
+  mean: 0.013369
+  variance: 0.0
+stage:2-gamma:0.25-depth:6:
+  latency: 0.013181
+  mean: 0.013181
+  variance: 0.0
+stage:2-gamma:0.25-depth:8:
+  latency: 0.015284
+  mean: 0.015284
+  variance: 0.0
+stage:3-gamma:0.75-depth:8:
+  latency: 0.022037
+  mean: 0.022037
+  variance: 0.0
+stage:3-gamma:0.75-depth:4:
+  latency: 0.013975
+  mean: 0.013975
+  variance: 0.0
+stage:3-gamma:0.75-depth:2:
+  latency: 0.010852
+  mean: 0.010852
+  variance: 0.0
+stage:3-gamma:0.75-depth:6:
+  latency: 0.017922
+  mean: 0.017922
+  variance: 0.0
+stage:3-gamma:0.25-depth:2:
+  latency: 0.010086
+  mean: 0.010086
+  variance: 0.0
+stage:3-gamma:0.25-depth:4:
+  latency: 0.01183
+  mean: 0.01183
+  variance: 0.0
+stage:3-gamma:0.25-depth:6:
+  latency: 0.012597
+  mean: 0.012597
+  variance: 0.0
+stage:3-gamma:0.25-depth:8:
+  latency: 0.014962
+  mean: 0.014962
+  variance: 0.0
+stage:3-gamma:0.5-depth:2:
+  latency: 0.009653
+  mean: 0.009653
+  variance: 0.0
+stage:3-gamma:0.5-depth:8:
+  latency: 0.016604
+  mean: 0.016604
+  variance: 0.0
+stage:3-gamma:0.5-depth:6:
+  latency: 0.01284
+  mean: 0.01284
+  variance: 0.0
+stage:3-gamma:0.5-depth:4:
+  latency: 0.012076
+  mean: 0.012076
+  variance: 0.0
+stage:4-gamma:0.75-depth:2:
+  latency: 0.011834
+  mean: 0.011834
+  variance: 0.0
+stage:4-gamma:0.75-depth:6:
+  latency: 0.020466
+  mean: 0.020466
+  variance: 0.0
+stage:4-gamma:0.25-depth:2:
+  latency: 0.009584
+  mean: 0.009584
+  variance: 0.0
+stage:4-gamma:0.25-depth:4:
+  latency: 0.011042
+  mean: 0.011042
+  variance: 0.0
+stage:4-gamma:0.5-depth:6:
+  latency: 0.013856
+  mean: 0.013856
+  variance: 0.0
+stage:4-gamma:0.5-depth:4:
+  latency: 0.012092
+  mean: 0.012092
+  variance: 0.0
+stage:4-gamma:0.75-depth:8:
+  latency: 0.025184
+  mean: 0.025184
+  variance: 0.0
+stage:4-gamma:0.75-depth:4:
+  latency: 0.016801
+  mean: 0.016801
+  variance: 0.0
+stage:4-gamma:0.25-depth:6:
+  latency: 0.011732
+  mean: 0.011732
+  variance: 0.0
+stage:4-gamma:0.25-depth:8:
+  latency: 0.013902
+  mean: 0.013902
+  variance: 0.0
+stage:4-gamma:0.5-depth:2:
+  latency: 0.009524
+  mean: 0.009524
+  variance: 0.0
+stage:4-gamma:0.5-depth:8:
+  latency: 0.016133
+  mean: 0.016133
+  variance: 0.0
+stage:5-gamma:0.75-depth:4:
+  latency: 0.012465
+  mean: 0.012465
+  variance: 0.0
+stage:5-gamma:0.75-depth:2:
+  latency: 0.009144
+  mean: 0.009144
+  variance: 0.0
+stage:5-gamma:0.75-depth:6:
+  latency: 0.015387
+  mean: 0.015387
+  variance: 0.0
+stage:5-gamma:0.75-depth:0:
+  latency: 0.005892
+  mean: 0.005892
+  variance: 0.0
+stage:5-gamma:0.25-depth:0:
+  latency: 0.005776
+  mean: 0.005776
+  variance: 0.0
+stage:5-gamma:0.25-depth:2:
+  latency: 0.009081
+  mean: 0.009081
+  variance: 0.0
+stage:5-gamma:0.25-depth:4:
+  latency: 0.009952
+  mean: 0.009952
+  variance: 0.0
+stage:5-gamma:0.25-depth:6:
+  latency: 0.011391
+  mean: 0.011391
+  variance: 0.0
+stage:5-gamma:0.5-depth:6:
+  latency: 0.00787
+  mean: 0.00787
+  variance: 0.0
+stage:5-gamma:0.5-depth:4:
+  latency: 0.005748
+  mean: 0.005748
+  variance: 0.0
+stage:5-gamma:0.5-depth:0:
+  latency: 0.001518
+  mean: 0.001518
+  variance: 0.0
+stage:5-gamma:0.5-depth:2:
+  latency: 0.003688
+  mean: 0.003688
+  variance: 0.0
+stage:6-gamma:0.5-depth:6:
+  latency: 0.010432
+  mean: 0.010432
+  variance: 0.0
+stage:6-gamma:0.5-depth:4:
+  latency: 0.007815
+  mean: 0.007815
+  variance: 0.0
+stage:6-gamma:0.5-depth:0:
+  latency: 0.002633
+  mean: 0.002633
+  variance: 0.0
+stage:6-gamma:0.5-depth:2:
+  latency: 0.005244
+  mean: 0.005244
+  variance: 0.0
+stage:6-gamma:0.75-depth:4:
+  latency: 0.015464
+  mean: 0.015464
+  variance: 0.0
+stage:6-gamma:0.75-depth:2:
+  latency: 0.011554
+  mean: 0.011554
+  variance: 0.0
+stage:6-gamma:0.75-depth:6:
+  latency: 0.019662
+  mean: 0.019662
+  variance: 0.0
+stage:6-gamma:0.75-depth:0:
+  latency: 0.006255
+  mean: 0.006255
+  variance: 0.0
+stage:6-gamma:0.25-depth:0:
+  latency: 0.006051
+  mean: 0.006051
+  variance: 0.0
+stage:6-gamma:0.25-depth:2:
+  latency: 0.009082
+  mean: 0.009082
+  variance: 0.0
+stage:6-gamma:0.25-depth:4:
+  latency: 0.010833
+  mean: 0.010833
+  variance: 0.0
+stage:6-gamma:0.25-depth:6:
+  latency: 0.012935
+  mean: 0.012935
+  variance: 0.0
+stage:7-gamma:0.5-depth:0:
+  latency: 0.003571
+  mean: 0.003571
+  variance: 0.0
+stage:7-gamma:0.5-depth:2:
+  latency: 0.007068
+  mean: 0.007068
+  variance: 0.0
+stage:7-gamma:0.75-depth:4:
+  latency: 0.007774
+  mean: 0.007774
+  variance: 0.0
+stage:7-gamma:0.75-depth:2:
+  latency: 0.006581
+  mean: 0.006581
+  variance: 0.0
+stage:7-gamma:0.5-depth:6:
+  latency: 0.011233
+  mean: 0.011233
+  variance: 0.0
+stage:7-gamma:0.5-depth:4:
+  latency: 0.00937
+  mean: 0.00937
+  variance: 0.0
+stage:7-gamma:0.25-depth:4:
+  latency: 0.004918
+  mean: 0.004918
+  variance: 0.0
+stage:7-gamma:0.25-depth:6:
+  latency: 0.006599
+  mean: 0.006599
+  variance: 0.0
+stage:7-gamma:0.75-depth:6:
+  latency: 0.015139
+  mean: 0.015139
+  variance: 0.0
+stage:7-gamma:0.75-depth:0:
+  latency: 0.005908
+  mean: 0.005908
+  variance: 0.0
+stage:7-gamma:0.25-depth:0:
+  latency: 0.005697
+  mean: 0.005697
+  variance: 0.0
+stage:7-gamma:0.25-depth:2:
+  latency: 0.008789
+  mean: 0.008789
+  variance: 0.0
+stage:8-gamma:0.25-depth:0:
+  latency: 0.006334
+  mean: 0.006334
+  variance: 0.0
+stage:8-gamma:0.25-depth:2:
+  latency: 0.008848
+  mean: 0.008848
+  variance: 0.0
+stage:8-gamma:0.25-depth:4:
+  latency: 0.010199
+  mean: 0.010199
+  variance: 0.0
+stage:8-gamma:0.25-depth:6:
+  latency: 0.012093
+  mean: 0.012093
+  variance: 0.0
+stage:8-gamma:0.5-depth:6:
+  latency: 0.0081
+  mean: 0.0081
+  variance: 0.0
+stage:8-gamma:0.5-depth:4:
+  latency: 0.005918
+  mean: 0.005918
+  variance: 0.0
+stage:8-gamma:0.5-depth:0:
+  latency: 0.001411
+  mean: 0.001411
+  variance: 0.0
+stage:8-gamma:0.5-depth:2:
+  latency: 0.003634
+  mean: 0.003634
+  variance: 0.0
+stage:8-gamma:0.75-depth:4:
+  latency: 0.011999
+  mean: 0.011999
+  variance: 0.0
+stage:8-gamma:0.75-depth:2:
+  latency: 0.009274
+  mean: 0.009274
+  variance: 0.0
+stage:8-gamma:0.75-depth:6:
+  latency: 0.014847
+  mean: 0.014847
+  variance: 0.0
+stage:8-gamma:0.75-depth:0:
+  latency: 0.005717
+  mean: 0.005717
+  variance: 0.0
